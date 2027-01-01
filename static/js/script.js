@@ -3,9 +3,6 @@
 const avatars = [
   'ray.png',
   'flame.jpg',
-  'telos.jpg',
-  'oled.jpg',
-  'orange.png',
   'cube.png',
   'dot.gif',
 ]

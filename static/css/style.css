@@ -78,6 +78,9 @@ div.item * {
   padding: 5px;
   margin-left: 1rem;
 }
+div.item a {
+  color: #96d8ff;
+}
 div.item li > * {
   padding: 0;
   margin: 0;
@@ -87,13 +90,22 @@ div.item.blood {
   border-color: #d35252;
   background-color: #BD4747;
 }
+div.item.blood a {
+  color: #39f5ff;
+}
 div.item.sea {
   border-color: #48719a;
   background-color: #41658A;
 }
+div.item.sea a {
+  color: #63ff02;
+}
 div.item.orange {
   border-color: #f49038;
   background-color: #e3812c;
+}
+div.item.orange a {
+  color: #e1ff00;
 }
 
 h1 {

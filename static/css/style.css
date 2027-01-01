@@ -67,7 +67,7 @@ div.item {
   font-size: 1rem;
   background-color: #75667f;
   border-radius: 1.5rem;
-  border: solid 10px #91829b;
+  border: solid 10px #887793;
   min-height: 10rem;
   width: 30rem;
   padding: 1rem;
@@ -84,7 +84,7 @@ div.item li > * {
 }
 
 div.item.blood {
-  border-color: #c45a5a;
+  border-color: #d35252;
   background-color: #BD4747;
 }
 div.item.sea {
@@ -92,8 +92,8 @@ div.item.sea {
   background-color: #41658A;
 }
 div.item.orange {
-  border-color: #EC9E5B;
-  background-color: #E99042;
+  border-color: #f49038;
+  background-color: #e3812c;
 }
 
 h1 {
